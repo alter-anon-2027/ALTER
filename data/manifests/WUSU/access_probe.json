@@ -1,0 +1,199 @@
+{
+  "dataset": "WUSU",
+  "checked_utc": "2026-11-19",
+  "official_repository": "https://github.com/AngieNikki/openWUSU",
+  "official_download_http": "http://rsidea.whu.edu.cn/resource_wusu_sharing.htm",
+  "official_download_https": "https://rsidea.whu.edu.cn/resource_wusu_sharing.htm",
+  "provider_probe": {
+    "http_status": 403,
+    "https_status": 403,
+    "content": "anti-bot security block returned before any archive link",
+    "archive_bytes": null,
+    "sha256": null
+  },
+  "mirror_probe": {
+    "baidu_url": "https://pan.baidu.com/s/1pceJNMhpInwkZaBBfqNe2g",
+    "page_http_status": 200,
+    "share_id": "10769449039",
+    "verification_get": "errno=2",
+    "verification_post": "errno=-12",
+    "archive_bytes": null,
+    "sha256": null
+  },
+  "published_layout": {
+    "sensor": "GF-2, four bands",
+    "temporal": "tri-temporal",
+    "sites": [
+      "Hongshan",
+      "Jiang’an"
+    ],
+    "classes": 11,
+    "binary_baseline_compatible": false,
+    "tree_observation": "train and test directories each expose per-site 3 temporal images, 3 temporal class maps, BCD labels for 2015-16 and 2016-18, and SCD labels for the same two transitions."
+  },
+  "status": "official_google_drive_accessible_smoke_verified_full_tree_listed",
+  "split_status": "train_test_directories_present; split semantics and semantic-track evaluator still require verification before benchmark reporting",
+  "note": "The published WUSU task is tri-temporal semantic change understanding. It is not entered into the binary change-detection baseline table without a semantic evaluator and verified split semantics. The official Google Drive tree is publicly listable and representative files are downloadable, with checksums recorded in the smoke manifest.",
+  "official_questionnaire": "http://mmegabvsddjhm102.mikecrm.com/TSn6dUY",
+  "official_questionnaire_status": 200,
+  "official_questionnaire_title": "Download statistics of the WUSU dataset",
+  "published_provider_links": {
+    "baidu_drive": "https://pan.baidu.com/s/1AlxRnSp2g03Awl0GZpBq3g?pwd=7799#list/path=%2F",
+    "baidu_extraction_code": "7799",
+    "google_drive_folder": "https://drive.google.com/drive/folders/1J9-BNenq46mPPi8GN1g88BQ2uT5DMehh?usp=drive_link",
+    "google_drive_folder_id": "1J9-BNenq46mPPi8GN1g88BQ2uT5DMehh"
+  },
+  "google_drive_probe": {
+    "folder_title": "OpenWUSU512",
+    "folder_http_status": 200,
+    "listed_file_count": 11160,
+    "listing_local": "data/raw/WUSU_folder_listing_compact.json",
+    "listing_sha256": "e044cc820a912dc3960f4e7f837b7c00d23f04a7ecba2d2863ac1c9034b6421f",
+    "layout_counts": {
+      "train/HS": 2880,
+      "train/JA": 2700,
+      "test/HS": 2880,
+      "test/JA": 2700,
+      "temporal_images": {
+        "HS": {
+          "train": {
+            "HS15": 288,
+            "HS16": 288,
+            "HS18": 288
+          },
+          "test": {
+            "HS15": 288,
+            "HS16": 288,
+            "HS18": 288
+          }
+        },
+        "JA": {
+          "train": {
+            "JA15": 270,
+            "JA16": 270,
+            "JA18": 270
+          },
+          "test": {
+            "JA15": 270,
+            "JA16": 270,
+            "JA18": 270
+          }
+        }
+      },
+      "change_labels": {
+        "HS": {
+          "train": {
+            "BCD": 576,
+            "SCD": 576
+          },
+          "test": {
+            "BCD": 576,
+            "SCD": 576
+          }
+        },
+        "JA": {
+          "train": {
+            "BCD": 540,
+            "SCD": 540
+          },
+          "test": {
+            "BCD": 540,
+            "SCD": 540
+          }
+        }
+      }
+    }
+  },
+  "smoke_materialization": {
+    "local_root": "data/raw/WUSU_smoke",
+    "manifest": "data/raw/WUSU_smoke/smoke_manifest.json",
+    "verified_files": [
+      {
+        "path": "test/HS/change/BCD/HS1516_0.tif",
+        "local": "data/raw/WUSU_smoke/test_HS_change_BCD_HS1516_0.tif",
+        "size": 18732,
+        "sha256": "5d682895b5eefaae8cc58a21dd276ac801894ad2a558a0249fa9b5d5beff77f7"
+      },
+      {
+        "path": "test/HS/class/HS15_0.tif",
+        "local": "data/raw/WUSU_smoke/test_HS_class_HS15_0.tif",
+        "size": 23010,
+        "sha256": "6b48327cfc72e0c0dcc67e8b6ba757af2d98c8446feebb33d5404168e7d96d3d"
+      },
+      {
+        "path": "test/HS/imgs/HS15_0.tif",
+        "local": "data/raw/WUSU_smoke/test_HS_imgs_HS15_0.tif",
+        "size": 962846,
+        "sha256": "1346fe8d026a76f159ca614a66ce507c4c73582d78e20b8f764d88959d528f4d"
+      },
+      {
+        "path": "train/HS/change/BCD/HS1516_0.tif",
+        "local": "data/raw/WUSU_smoke/train_HS_change_BCD_HS1516_0.tif",
+        "size": 18420,
+        "sha256": "3c5ccc7894550d7a5349d4543ab665e4a779c26ff97329842479f902c5896d2d"
+      },
+      {
+        "path": "train/HS/change/SCD/HS1618_0.tif",
+        "local": "data/raw/WUSU_smoke/train_HS_change_SCD_HS1618_0.tif",
+        "size": 19146,
+        "sha256": "995e4cbb07cece9c36e75e870e744f3798bca8cadcdf00a0b77ce37832b069b8"
+      },
+      {
+        "path": "train/HS/class/HS15_0.tif",
+        "local": "data/raw/WUSU_smoke/train_HS_class_HS15_0.tif",
+        "size": 21168,
+        "sha256": "0324f45b3eff33358d03a431dd33d0f0ab4c81368d74eec862acd2996fc4bb11"
+      },
+      {
+        "path": "train/HS/imgs/HS15_0.tif",
+        "local": "data/raw/WUSU_smoke/train_HS_imgs_HS15_0.tif",
+        "size": 1015236,
+        "sha256": "ac5e25478e498f5b95f726cab2f1b7202c0895dd5ca26137120e29c0622ab647"
+      },
+      {
+        "path": "train/HS/imgs/HS18_0.tif",
+        "local": "data/raw/WUSU_smoke/train_HS_imgs_HS18_0.tif",
+        "size": 1075614,
+        "sha256": "0086da1902af72895d6b66a0cbd85c438a083d0b9c734b0b5af17e092ab27ccd"
+      },
+      {
+        "path": "train/JA/change/BCD/JA1516_0.tif",
+        "local": "data/raw/WUSU_smoke/train_JA_change_BCD_JA1516_0.tif",
+        "size": 16154,
+        "sha256": "be5e1647e627d22d227e75ae9805f495a826215dc83f1271dc14e25dced2f7f3"
+      },
+      {
+        "path": "train/JA/change/SCD/JA1618_0.tif",
+        "local": "data/raw/WUSU_smoke/train_JA_change_SCD_JA1618_0.tif",
+        "size": 16286,
+        "sha256": "9dd2b15251a87cbe0ff1d705df332814fd3acfcc592669d39fbe2435b50673fd"
+      },
+      {
+        "path": "train/JA/class/JA15_0.tif",
+        "local": "data/raw/WUSU_smoke/train_JA_class_JA15_0.tif",
+        "size": 17814,
+        "sha256": "cb07100137e46ad2a9ddba4febb9876cad55aed9d1e4abac3a248230f98b8ca6"
+      },
+      {
+        "path": "train/JA/imgs/JA15_0.tif",
+        "local": "data/raw/WUSU_smoke/train_JA_imgs_JA15_0.tif",
+        "size": 970416,
+        "sha256": "175a1c68974da679c8fa886fc4867accc668b3dcdf8c8cc1d1277460a8c2ac56"
+      },
+      {
+        "path": "train/JA/imgs/JA18_0.tif",
+        "local": "data/raw/WUSU_smoke/train_JA_imgs_JA18_0.tif",
+        "size": 1035804,
+        "sha256": "aa549c97d53ba0db4f6ffb8d2aa99fbba99ee14c8e14bb55890c84b09aa70338"
+      }
+    ],
+    "formats": {
+      "images": "512x512 RGBA TIFF, four uint8 bands observed with PIL",
+      "class": "512x512 palette TIFF, values 0..11 observed",
+      "BCD": "512x512 palette TIFF, values 0..2 observed",
+      "SCD": "512x512 palette TIFF, values include 0,1 and transition codes up to 130 observed"
+    },
+    "smoke_scope": "13 representative TIFFs from train/test, HS/JA, images/classes/BCD/SCD. Full dataset was listed but not downloaded.",
+    "download_tool": "gdown direct Google Drive file IDs"
+  }
+}

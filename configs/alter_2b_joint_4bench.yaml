@@ -1,0 +1,38 @@
+# ALTER-2B Unified 4-Benchmark Natural-Language Joint Training & Zero-Shot CLCD Transfer
+entrypoint: reglob.train_joint
+preset: alter
+model:
+  model_path: Qwen/Qwen3-VL-2B-Instruct
+  reasoner: qwen
+  task: bcd
+  position_mode: aligned
+  temporal_offset: 0
+  attention_mode: symmetric
+  prompt_first: true
+  tok_residual: true
+  include_final_vit: true
+  corr_align: true
+  corr_windowed: true
+  corr_radius: 2
+  corr_source: llm
+  nuisance_routing: true
+  lora_rank: 16
+  vit_lora: true
+tasks:
+  in_domain:
+    LEVIR-CD: building
+    WHU-CD: building
+    SYSU-CD: landcover
+    S2Looking: building
+  zero_shot_holdout:
+    CLCD: cropland
+    CDD: seasonal_objects
+training:
+  gpus: 2
+  batch_per_gpu: 4
+  iters: 40000
+  eval_every: 4000
+  crop: 256
+  lr: 5.0e-5
+  lr_decoder: 4.0e-4
+  seed: 17

@@ -1,0 +1,45 @@
+# ALTER (8B) Binary Change Detection Preset (LEVIR-CD, WHU-CD, SYSU-CD, CDD, S2Looking)
+entrypoint: reglob.train
+preset: alter
+model:
+  model_path: Qwen/Qwen3-VL-8B-Instruct
+  reasoner: qwen
+  task: bcd
+  position_mode: aligned
+  temporal_offset: 0
+  attention_mode: symmetric
+  prompt_first: true
+  tok_residual: true
+  include_final_vit: true
+  corr_align: true
+  corr_windowed: true
+  corr_radius: 2
+  corr_source: llm
+  query_mode: hypothesis
+  nuisance_routing: true
+  decoder_mode: full
+  decoder_dim: 256
+  vit_scale: 2.0
+  lora_rank: 16
+  lora_alpha: 32.0
+  lora_dropout: 0.05
+  vit_lora: true
+training:
+  gpus: 2
+  batch_per_gpu: 4
+  crop: 256
+  optimizer: adamw
+  lr: 4.0e-5
+  lr_decoder: 4.0e-4
+  weight_decay: 0.01
+  warmup: 500
+  lr_schedule: cosine
+  lambda_aux: 0.4
+  lambda_hyp: 0.1
+  seeds: [17, 23, 29]
+  schedules_iters:
+    LEVIR-CD: 20000
+    WHU-CD: 20000
+    SYSU-CD: 30000
+    CDD: 30000
+    S2Looking: 40000

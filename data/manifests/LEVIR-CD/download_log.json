@@ -1,0 +1,31 @@
+{
+  "dataset": "LEVIR-CD",
+  "provider": "official Google Drive archive links",
+  "archives": [
+    {
+      "url": "https://drive.usercontent.google.com/download?id=18GuoCuBn48oZKAlEo-LrNwABrFhVALU-&export=download&confirm=t",
+      "output": "data\\raw\\LEVIR-CD\\archives\\train.zip",
+      "bytes": 1721956862,
+      "sha256": "ee3a65a73d2ae88f691ff342a7124f8c8b573eb9b9ec1dd67582ebde3fa87625",
+      "content_range": "",
+      "downloaded_at_epoch": 1795083264
+    },
+    {
+      "url": "https://drive.usercontent.google.com/download?id=1BqSt4ueO7XAyQ_84mUjswUSJt13ZBuzG&export=download&confirm=t",
+      "output": "data\\raw\\LEVIR-CD\\archives\\val.zip",
+      "bytes": 246152048,
+      "sha256": "0739bb257b0237631e58d196da6530bc82ff2eb5acb8056cd8444d2f94d058c7",
+      "content_range": "",
+      "downloaded_at_epoch": 1795083348
+    },
+    {
+      "url": "https://drive.usercontent.google.com/download?id=1jj3qJD_grJlgIhUWO09zibRGJe0R4Tn0&export=download&confirm=t",
+      "output": "data\\raw\\LEVIR-CD\\archives\\test.zip",
+      "bytes": 496305323,
+      "sha256": "0bdf73ebd220f392fd58dea8b6cb0e369a8d8d2f59c29827d2349178e3131287",
+      "content_range": "",
+      "downloaded_at_epoch": 1795083407
+    }
+  ],
+  "extraction": "python -m zipfile -e <archive> data/raw/LEVIR-CD/staging/<split>; python scripts/prepare_levir_layout.py --dataset-root data/raw/LEVIR-CD"
+}

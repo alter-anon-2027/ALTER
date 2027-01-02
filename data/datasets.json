@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "policy": {
+    "download_mode": "manifest-first",
+    "split_rule": "scene_or_geographic_block_first",
+    "patch_leakage": "forbidden",
+    "validation_selection": "maximize_primary_metric_on_validation_only",
+    "checksums": "sha256_after_download",
+    "raw_data_directory": "data/raw",
+    "processed_data_directory": "data/processed"
+  },
+  "datasets": [
+    {
+      "id": "WHU-CD",
+      "family": "binary_change_detection",
+      "domain": "very_high_resolution_building_change",
+      "modalities": [
+        "optical_t1",
+        "optical_t2"
+      ],
+      "classes": [
+        "unchanged",
+        "changed"
+      ],
+      "official_source": "https://gpcv.whu.edu.cn/data/building_dataset.html",
+      "reference_code_source": "https://github.com/wm-Githuber/AFCF3D-Net",
+      "expected_layout": "A/, B/, label/, list/train.txt, list/val.txt, list/test.txt",
+      "split_policy": "use official scene/block split when available; otherwise create geographic block split before tiling",
+      "status": "annotation_verified_images_deferred",
+      "license_note": "verify dataset terms at download time"
+    },
+    {
+      "id": "LEVIR-CD",
+      "family": "binary_change_detection",
+      "domain": "very_high_resolution_building_change_long_gap",
+      "modalities": [
+        "optical_t1",
+        "optical_t2"
+      ],
+      "classes": [
+        "unchanged",
+        "changed"
+      ],
+      "official_source": "https://justchenhao.github.io/LEVIR/",
+      "reference_code_source": "https://github.com/wm-Githuber/AFCF3D-Net",
+      "expected_layout": "A/, B/, label/, list/train.txt, list/val.txt, list/test.txt",
+      "split_policy": "keep official train/validation/test scene partitions and record patch provenance",
+      "status": "downloaded_and_layout_verified",
+      "license_note": "verify dataset terms at download time"
+    },
+    {
+      "id": "SYSU-CD",
+      "family": "binary_change_detection",
+      "domain": "heterogeneous_urban_change",
+      "modalities": [
+        "optical_t1",
+        "optical_t2"
+      ],
+      "classes": [
+        "unchanged",
+        "changed"
+      ],
+      "official_source": "https://github.com/liumency/SYSU-CD",
+      "reference_code_source": "https://github.com/wm-Githuber/AFCF3D-Net",
+      "expected_layout": "A/, B/, label/, list/train.txt, list/val.txt, list/test.txt",
+      "split_policy": "retain the published split and verify no tile overlap across split files",
+      "status": "provider_blocked_manifest_only",
+      "license_note": "verify dataset terms at download time"
+    },
+    {
+      "id": "SECOND",
+      "family": "semantic_change_detection",
+      "domain": "multi_class_urban_land_cover_change",
+      "modalities": [
+        "optical_t1",
+        "optical_t2"
+      ],
+      "classes": [
+        "no_change",
+        "non_greenery_change",
+        "new_greenery",
+        "degraded_greenery"
+      ],
+      "official_source": "https://captain-whu.github.io/SCD/",
+      "reference_code_source": null,
+      "expected_layout": "images_t1/, images_t2/, labels/ with scene identifiers",
+      "split_policy": "split by original scene or city before patch extraction",
+      "status": "downloaded_archive_split_pending",
+      "license_note": "verify dataset terms and label remapping provenance"
+    },
+    {
+      "id": "WUSU",
+      "family": "semantic_change_detection",
+      "domain": "urban_greenery_and_disaster_change",
+      "modalities": [
+        "rgb_t1",
+        "rgb_t2"
+      ],
+      "optional_modalities": [
+        "nir_t1",
+        "nir_t2"
+      ],
+      "classes": [
+        "no_change",
+        "non_greenery_change",
+        "new_greenery",
+        "degraded_greenery"
+      ],
+      "official_source": "recorded in the supplied Javed et al. paper; confirm source before download",
+      "reference_code_source": null,
+      "expected_layout": "images_t1/, images_t2/, labels/ with scene identifiers",
+      "split_policy": "split by city/year scene; do not remove no-change patches before split audit",
+      "status": "manifest_only",
+      "license_note": "verify source and permissions before redistribution"
+    },
+    {
+      "id": "MSOSCD",
+      "family": "multisource_change_detection",
+      "domain": "cross_sensor_built_up_change",
+      "modalities": [
+        "vhr_t1",
+        "vhr_t2",
+        "sentinel1_t1",
+        "sentinel1_t2",
+        "sentinel2_t1",
+        "sentinel2_t2"
+      ],
+      "classes": [
+        "unchanged",
+        "built_up_change"
+      ],
+      "official_source": "https://github.com/Lihy256/MSCDUnet",
+      "reference_code_source": "https://github.com/Lihy256/MSCDUnet",
+      "expected_layout": "SAR/ and OPT/ arranged as two dates, plus labels and split files",
+      "split_policy": "use the published train/validation/test scene groups and preserve spatial separation",
+      "status": "downloaded_archive_split_pending",
+      "license_note": "repository README lists Baidu and Google Drive downloads; verify terms"
+    },
+    {
+      "id": "MSBC",
+      "family": "multisource_change_detection",
+      "domain": "spatial_shift_built_up_change",
+      "modalities": [
+        "vhr_t1",
+        "vhr_t2",
+        "sentinel1_t1",
+        "sentinel1_t2",
+        "sentinel2_t1",
+        "sentinel2_t2"
+      ],
+      "classes": [
+        "unchanged",
+        "built_up_change"
+      ],
+      "official_source": "https://github.com/Lihy256/MSCDUnet",
+      "reference_code_source": "https://github.com/Lihy256/MSCDUnet",
+      "expected_layout": "SAR/ and OPT/ arranged as two dates, plus labels and split files",
+      "split_policy": "keep the spatially separate test region and never merge it into training tiles",
+      "status": "downloaded_archive_split_pending",
+      "license_note": "repository README lists Baidu and Google Drive downloads; verify terms"
+    },
+    {
+      "id": "CaFFe",
+      "family": "boundary_transfer",
+      "domain": "sar_glacier_calving_front",
+      "modalities": [
+        "sar_t1",
+        "sar_t2_or_single_scene"
+      ],
+      "classes": [
+        "non_front",
+        "front"
+      ],
+      "official_source": "https://essd.copernicus.org/articles/14/4287/2022/",
+      "reference_code_source": "https://github.com/Tangyu35/Calving-front-detection",
+      "expected_layout": "scene images, front masks, and documented train/test regions",
+      "split_policy": "split by glacier region and preserve Columbia/Mapple held-out regions",
+      "status": "transfer_track_manifest_only",
+      "license_note": "verify CaFFe data license and redistribution terms"
+    },
+    {
+      "id": "Alpine-Crevasse",
+      "family": "boundary_transfer",
+      "domain": "rgb_alpine_glacier_crevasse",
+      "modalities": [
+        "rgb_orthophoto"
+      ],
+      "classes": [
+        "background",
+        "crevasse"
+      ],
+      "official_source": "https://geoservice.dlr.de/web/datasets/glacier_crevasses",
+      "reference_code_source": "https://github.com/khdlr/HED-UNet",
+      "expected_layout": "orthophoto scenes, glacier masks, crevasse labels, and scene identifiers",
+      "split_policy": "hold out complete glacier scenes, not random tiles",
+      "status": "transfer_track_manifest_only",
+      "license_note": "DLR GeoService and DOI 10.15489/fnjn62mbz324 terms must be retained"
+    },
+    {
+      "id": "SensatUrban",
+      "family": "point_cloud_transfer",
+      "domain": "urban_point_cloud_semantic_segmentation",
+      "modalities": [
+        "xyz",
+        "rgb"
+      ],
+      "classes": [
+        "ground",
+        "vegetation",
+        "building",
+        "wall",
+        "bridge",
+        "parking",
+        "rail",
+        "traffic_road",
+        "street_furniture",
+        "car",
+        "footpath",
+        "bike",
+        "water"
+      ],
+      "official_source": "https://github.com/QingyongHu/SensatUrban",
+      "reference_code_source": "https://gitee.com/zhanwenxiao/SADNet",
+      "expected_layout": "point-cloud files, labels, and official train/validation/test block lists",
+      "split_policy": "use official block split; never sample neighboring points across split boundaries",
+      "status": "transfer_track_manifest_only",
+      "license_note": "verify dataset license before redistribution"
+    }
+  ]
+}

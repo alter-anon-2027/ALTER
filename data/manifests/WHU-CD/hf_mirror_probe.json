@@ -1,0 +1,20 @@
+{
+  "dataset": "WHU-CD",
+  "source": "third-party Hugging Face mirror",
+  "repository": "https://huggingface.co/datasets/Csc722Sp26Group1/CSC722_SP26_GROUP1_CHANGE_DETECTION",
+  "revision": "18511f746b3c7fb11ad077077da17f9c1a1ac278",
+  "file": "WHU-CD256.zip",
+  "file_bytes": 1914275276,
+  "file_sha256": "1a3201a329a077af0b2c92774cdc0ba4c88d2b1b9ea4871de627f119518160ad",
+  "file_xet_hash": "75e7826f2501644504847f860a602f2fc312454330fa1bafe85a8f777bbd3e1c",
+  "checked_utc": "2026-11-19",
+  "declared_layout": "A/B/label plus list/train.txt, list/val.txt, list/test.txt",
+  "declared_counts": {
+    "train": 5947,
+    "val": 743,
+    "test": 744
+  },
+  "local_archive": "data/raw/WHU-CD-third-party/Csc722Sp26Group1_CSC722_SP26_GROUP1_CHANGE_DETECTION/WHU-CD256.zip",
+  "official_provenance": "not claimed; the official WHU-CD image provider remains blocked and the mirror is a community upload",
+  "status": "third_party_archive_sha_verified_pending_server_smoke"
+}

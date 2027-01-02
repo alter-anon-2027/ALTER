@@ -1,0 +1,27 @@
+model:
+  in_channels: 3
+  num_classes: 2
+  # The declared benchmark backbone. Use `backbone: compact` only for the
+  # dependency-free diagnostic smoke path.
+  backbone: convnext_tiny
+  pretrained_backbone: false
+  channels: [96, 192, 384, 768]
+  modality_adapter: shared_1x1_to_rgb
+  qwen_text_dim: null
+loss:
+  boundary_weight: 0.25
+data:
+  image_size: 128
+  # uint8/uint16 use 255/65535. Other integer and floating rasters outside
+  # [-1, 1] require an explicit source scale before training.
+  input_scale: null
+  channel_mean: null
+  channel_std: null
+  train_manifest: null
+  val_manifest: null
+  test_manifest: null
+experiment:
+  seed: 0
+  max_epochs: 100
+  batch_size: 8
+  primary_metric: mean_iou

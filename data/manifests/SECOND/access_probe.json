@@ -1,0 +1,12 @@
+{
+  "dataset": "SECOND",
+  "checked_utc": "2026-11-19",
+  "details": {
+    "official_page": "https://captain-whu.github.io/SCD/",
+    "archive_url": "https://drive.usercontent.google.com/download?id=1QlAdzrHpfBIOZ6SK78yHF2i1u6tikmBc&export=download&confirm=t",
+    "archive": "second.zip",
+    "expected_bytes": 2406111691,
+    "expected_layout": "images_t1/, images_t2/, labels/ with scene identifiers",
+    "status": "downloaded_archive_split_pending"
+  }
+}

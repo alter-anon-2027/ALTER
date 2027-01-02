@@ -1,0 +1,23 @@
+{
+  "dataset": "WHU-CD",
+  "root": "data/raw/WHU-CD-third-party/Csc722Sp26Group1_CSC722_SP26_GROUP1_CHANGE_DETECTION/WHU-CD256",
+  "source": "third-party Hugging Face community archive",
+  "splits": {
+    "train": {
+      "A": 5947,
+      "B": 5947,
+      "label": 5947
+    },
+    "val": {
+      "A": 743,
+      "B": 743,
+      "label": 743
+    },
+    "test": {
+      "A": 744,
+      "B": 744,
+      "label": 744
+    }
+  },
+  "official_provenance": false
+}

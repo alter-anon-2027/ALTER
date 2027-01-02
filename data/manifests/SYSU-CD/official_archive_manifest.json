@@ -1,0 +1,49 @@
+{
+  "dataset": "SYSU-CD",
+  "status": "official_archives_verified_materialized",
+  "source": "SYSU-CD official OneDrive distribution linked by official repository",
+  "access_reference": "data/manifests/SYSU-CD/access_probe.json",
+  "archives": {
+    "train": {
+      "path": "data/raw/SYSU-CD-official/train.zip",
+      "bytes": 3328124113,
+      "sha256": "1adfd17cad4b407f1ee81023b926175bcf336337caf1e25d88d0364ab668a842"
+    },
+    "val": {
+      "path": "data/raw/SYSU-CD-official/val.zip",
+      "bytes": 1111161507,
+      "sha256": "1f76fdd0d232b7f69520e58b7c52e8fed2296659fc2dbdca01831e1d3a479016"
+    },
+    "test": {
+      "path": "data/raw/SYSU-CD-official/test.zip",
+      "bytes": 1116073426,
+      "sha256": "b08ff328bb310ccf36284d4d689260c5b3fcc390ea0a0efd1d4d7ea13c527ae9"
+    }
+  },
+  "layout_root": "data/raw/SYSU-CD-official/layout128_retry",
+  "layout_sha256": "71ff8fc2ab899093385f035d3dd059e220dbd5813014f96e07c0978ff90f5a66",
+  "size": 128,
+  "splits": {
+    "train": {
+      "A": 12000,
+      "B": 12000,
+      "label": 12000
+    },
+    "val": {
+      "A": 4000,
+      "B": 4000,
+      "label": 4000
+    },
+    "test": {
+      "A": 4000,
+      "B": 4000,
+      "label": 4000
+    }
+  },
+  "lists": {
+    "train": "0de376eb8996a8a5cc2ee3f6e962f045a2db66d06148a6cf2129cb3e85d6a361",
+    "val": "f9b3b26647281e5f3401ed452bb094e65f763ff3d9332f5b839b2ebcadd9a124",
+    "test": "84207bd00237c4e7c14d3edec2021d19aa9b395a34e1bc7eb867f15448ae1a50"
+  },
+  "provenance_note": "Archive and layout hashes are recorded outside Git. Raw archives and PNGs remain on E: and node_b work volume."
+}

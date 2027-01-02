@@ -1,0 +1,591 @@
+{
+  "dataset": "LEVIR-CD",
+  "split": "test",
+  "training_protocol": "20 epochs, 64 train / 16 validation, seed 17, 128x128",
+  "scene_count": 128,
+  "modes": [
+    "fc_ef",
+    "fc_siam_conc",
+    "fc_siam_diff",
+    "dsifn",
+    "stanet",
+    "snunet32",
+    "changeformer",
+    "bit",
+    "lightcdnet",
+    "ReGLoB-CD"
+  ],
+  "result_roots": [
+    "work/runs/levir_full_test128_rich_metrics_20ep",
+    "work/runs/reglob_levir_smoke_20ep",
+    "work/runs/levir_baseline_matrix_20ep"
+  ],
+  "files": [
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/bit/best.pt",
+      "bytes": 443185,
+      "sha256": "0a9510b5d9dea7436db61a6eea5d03054cdc2fe94abf5a7a912f844dcff1fcbf"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/bit/config.json",
+      "bytes": 339,
+      "sha256": "9f6ac3c1622b9543fb4d10ec5cf93af541f8196b9fe7c8b18be2ab86cb9c768d"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/bit/metrics.jsonl",
+      "bytes": 4787,
+      "sha256": "9f4d55cab01ed25b6e8936e22ac2a5eaa721a44f739b64e76f7c3241d71fa2cc"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/bit/run_status.json",
+      "bytes": 252,
+      "sha256": "50ce3bbbfab6951e66623ddd1cbdff6a4bee93017e34987bd974f6dc0b51fedb"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/bit/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/bit/stdout.txt",
+      "bytes": 253,
+      "sha256": "5708bd570d1932a712d324143bd6c124b7c68a32dc50ee681d54f02930974505"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/bit/train_manifest.jsonl",
+      "bytes": 18336,
+      "sha256": "58fd6ef8e5fbee959b2c2cf12d630cd35bbf1e9420f10df1d5f2be9de22f8fd4"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/bit/val_manifest.jsonl",
+      "bytes": 4360,
+      "sha256": "78487df74e7edb952ec8ef9024cf22b1e15a203d8e8cd8ec78a1cdf5967c80ef"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/changeformer/best.pt",
+      "bytes": 443185,
+      "sha256": "f6c95e1cbdc187aad53532ba406c6b14f8d9c642c75c7c0f595e71794495a6aa"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/changeformer/config.json",
+      "bytes": 366,
+      "sha256": "5256c567e7c0f85e71fb6cf4df0450a26b25135a468d6cf0328b036e9720cc8a"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/changeformer/metrics.jsonl",
+      "bytes": 4965,
+      "sha256": "58c73baee2005ef641cb213a2ae90d2990970edba1bf35e8c9a650b92cfc5a9b"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/changeformer/run_status.json",
+      "bytes": 252,
+      "sha256": "b38a9f95dba41ec63e478a59630957f0a3fdb88fe7ecaf3e783189dfcac27644"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/changeformer/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/changeformer/stdout.txt",
+      "bytes": 253,
+      "sha256": "065ff044ab846139eb4bb59b919d85d988241fb4dcf7c84d867d4dd077c84cfc"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/changeformer/train_manifest.jsonl",
+      "bytes": 18336,
+      "sha256": "58fd6ef8e5fbee959b2c2cf12d630cd35bbf1e9420f10df1d5f2be9de22f8fd4"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/changeformer/val_manifest.jsonl",
+      "bytes": 4360,
+      "sha256": "78487df74e7edb952ec8ef9024cf22b1e15a203d8e8cd8ec78a1cdf5967c80ef"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/dsifn/best.pt",
+      "bytes": 406217,
+      "sha256": "e0be33b109e3c768645433de3a205c5a2241c20e0126453c100c1971b15c3b97"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/dsifn/config.json",
+      "bytes": 345,
+      "sha256": "a406f882a226c2cba02b5ccfef683a4b30b5c3c7d7b2bf9a2fa074ef890411a3"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/dsifn/metrics.jsonl",
+      "bytes": 4886,
+      "sha256": "caf9f6d3b6ef98572922a55c22bdafaac8ef980d17b48cfd531e823340d4d196"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/dsifn/run_status.json",
+      "bytes": 252,
+      "sha256": "36581084aaa4e641114613b1380334af93c95f317699c890c2250b874aa03acc"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/dsifn/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/dsifn/stdout.txt",
+      "bytes": 253,
+      "sha256": "cb93b37cfccf67ffa4c5465195179df35e77ee20b9ca093f5e9c0aef83013410"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/dsifn/train_manifest.jsonl",
+      "bytes": 18336,
+      "sha256": "58fd6ef8e5fbee959b2c2cf12d630cd35bbf1e9420f10df1d5f2be9de22f8fd4"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/dsifn/val_manifest.jsonl",
+      "bytes": 4360,
+      "sha256": "78487df74e7edb952ec8ef9024cf22b1e15a203d8e8cd8ec78a1cdf5967c80ef"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/fc_ef/best.pt",
+      "bytes": 404489,
+      "sha256": "7abc4cd8fc69206a6e382000c0de30c91a66c60d4c5c74471c8991df3b5e2757"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/fc_ef/config.json",
+      "bytes": 345,
+      "sha256": "4a7f761f519627328bd2ab2740da9a0f92d5c0cc1e8d55b2e03fda2506b955e7"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/fc_ef/metrics.jsonl",
+      "bytes": 4829,
+      "sha256": "a6b9bba6f8c0ecdf2fbe3d4d7b01c7da1426318db9ce0b1cc62f98b11a9bd0b5"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/fc_ef/run_status.json",
+      "bytes": 251,
+      "sha256": "87e6b2fa376a7b47b00f917dc27d0bbe3f20b9ba892329271ecce7a4407d41ef"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/fc_ef/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/fc_ef/stdout.txt",
+      "bytes": 252,
+      "sha256": "7890e60760ecaf7fbe2084b83cab1d106378411a2d4d23332f90b974a7da6140"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/fc_ef/train_manifest.jsonl",
+      "bytes": 18336,
+      "sha256": "58fd6ef8e5fbee959b2c2cf12d630cd35bbf1e9420f10df1d5f2be9de22f8fd4"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/fc_ef/val_manifest.jsonl",
+      "bytes": 4360,
+      "sha256": "78487df74e7edb952ec8ef9024cf22b1e15a203d8e8cd8ec78a1cdf5967c80ef"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/fc_siam_conc/best.pt",
+      "bytes": 434933,
+      "sha256": "9d7ae8f7984b0027944cea9b3a44a4da040f01219df8878afacbf209e29c6817"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/fc_siam_conc/config.json",
+      "bytes": 366,
+      "sha256": "d49a47b708d9ee929d8861092a8378c5b2fb502ead4e04afa325f100c87efbeb"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/fc_siam_conc/metrics.jsonl",
+      "bytes": 5028,
+      "sha256": "09a0c58e91e7d8054d90a43ad9af59d5e94d757237dbb039f4887b378d14b74b"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/fc_siam_conc/run_status.json",
+      "bytes": 252,
+      "sha256": "b857096380aacdd28d3097bab61365187d43d280707586fc656da20054b29858"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/fc_siam_conc/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/fc_siam_conc/stdout.txt",
+      "bytes": 253,
+      "sha256": "d1934b5958aa5d7c8fadafccfd0c658f3921636ced9a95a48910c7522ef5a845"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/fc_siam_conc/train_manifest.jsonl",
+      "bytes": 18336,
+      "sha256": "58fd6ef8e5fbee959b2c2cf12d630cd35bbf1e9420f10df1d5f2be9de22f8fd4"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/fc_siam_conc/val_manifest.jsonl",
+      "bytes": 4360,
+      "sha256": "78487df74e7edb952ec8ef9024cf22b1e15a203d8e8cd8ec78a1cdf5967c80ef"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/fc_siam_diff/best.pt",
+      "bytes": 404489,
+      "sha256": "6d73038f9f667f08a87cb2510420c216ce51bbeb8daa1c18cd1eb667b784ee85"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/fc_siam_diff/config.json",
+      "bytes": 366,
+      "sha256": "ee8a9cc326868d810f22eb35bc2a72a0fb6478b337081b3dd6b4fc2e9c20fe49"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/fc_siam_diff/metrics.jsonl",
+      "bytes": 4966,
+      "sha256": "fd5923570c4703b8c45bcd33e179ef16116b2964dce4398c8e9a23b86d03c06d"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/fc_siam_diff/run_status.json",
+      "bytes": 252,
+      "sha256": "21dd38d66d4ac6a22c5f5d995b8dfd687f4c37c78a5af5aade9e31fba8819d7a"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/fc_siam_diff/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/fc_siam_diff/stdout.txt",
+      "bytes": 253,
+      "sha256": "599761ca79bca787560d9b39a7fa7c0e2d335efb0edc862becc77471af5ad561"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/fc_siam_diff/train_manifest.jsonl",
+      "bytes": 18336,
+      "sha256": "58fd6ef8e5fbee959b2c2cf12d630cd35bbf1e9420f10df1d5f2be9de22f8fd4"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/fc_siam_diff/val_manifest.jsonl",
+      "bytes": 4360,
+      "sha256": "78487df74e7edb952ec8ef9024cf22b1e15a203d8e8cd8ec78a1cdf5967c80ef"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/lightcdnet/best.pt",
+      "bytes": 405309,
+      "sha256": "364eff14bb8dc6d216cde7cc91afbb093f19ecfd0cc76e755c3d8c51f48a1512"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/lightcdnet/config.json",
+      "bytes": 360,
+      "sha256": "cd2f5c8cb564320ee8f0931674303775c9f090528e7847539a2d4c1a880c4132"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/lightcdnet/metrics.jsonl",
+      "bytes": 4940,
+      "sha256": "b3f200c26ac7fa22a0e0e754d73c3be8d11733f09f729ca7c3ba25fe7289d706"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/lightcdnet/run_status.json",
+      "bytes": 252,
+      "sha256": "07673f363f10586f10220fcf223a5d19b752070011f440e02cda181757a64237"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/lightcdnet/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/lightcdnet/stdout.txt",
+      "bytes": 253,
+      "sha256": "1c769de78ff81e415e48722bf553ae6d81c8cd7c62753ffed6b6fdce24eba6df"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/lightcdnet/train_manifest.jsonl",
+      "bytes": 18336,
+      "sha256": "58fd6ef8e5fbee959b2c2cf12d630cd35bbf1e9420f10df1d5f2be9de22f8fd4"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/lightcdnet/val_manifest.jsonl",
+      "bytes": 4360,
+      "sha256": "78487df74e7edb952ec8ef9024cf22b1e15a203d8e8cd8ec78a1cdf5967c80ef"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/matrix_summary.json",
+      "bytes": 2864,
+      "sha256": "db26dbdabb8fcd9f98ca3ffb409d097bde08b3fa254357f0a4e9a83a86608749"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/snunet32/best.pt",
+      "bytes": 1535241,
+      "sha256": "3e0ff3fb54f941ad3d5f6e62050f3b879506632a9be556a2bdac1f522d435efb"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/snunet32/config.json",
+      "bytes": 354,
+      "sha256": "419bf4cefb31038622312f55c606bc34908d815aa9fd1846e475b9ee5a6827c0"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/snunet32/metrics.jsonl",
+      "bytes": 4956,
+      "sha256": "b8b4330a27cd236f02ba0b3f0653cbcb93470d5a2640f175b38fb4aad43606f6"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/snunet32/run_status.json",
+      "bytes": 252,
+      "sha256": "e118caabc32da6e3a852aab1143a30da45af7ddd2b857938ba5e0c2027536c6a"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/snunet32/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/snunet32/stdout.txt",
+      "bytes": 253,
+      "sha256": "df17c6b1be197d75228169994b62ff78f8d76f2f41ad7d592283087c3fcf66d8"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/snunet32/train_manifest.jsonl",
+      "bytes": 18336,
+      "sha256": "58fd6ef8e5fbee959b2c2cf12d630cd35bbf1e9420f10df1d5f2be9de22f8fd4"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/snunet32/val_manifest.jsonl",
+      "bytes": 4360,
+      "sha256": "78487df74e7edb952ec8ef9024cf22b1e15a203d8e8cd8ec78a1cdf5967c80ef"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/stanet/best.pt",
+      "bytes": 407229,
+      "sha256": "3073e79cfc40557296cf49e2fe2166a9f63924f1e65885fed436a2deb7c8416d"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/stanet/config.json",
+      "bytes": 348,
+      "sha256": "4f2e27baa7245080f6c3de942b54079032ae9353a452f63a06451df59225d73b"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/stanet/metrics.jsonl",
+      "bytes": 4834,
+      "sha256": "c657d14f23fd0c083e8c5087e9dfa3bc118610d60d418910caf04a4f61497093"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/stanet/run_status.json",
+      "bytes": 252,
+      "sha256": "7c243bdd69da0e2f6c518d82f110e53f4a0108edd61ece1778a72cc8f77f4d8b"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/stanet/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/stanet/stdout.txt",
+      "bytes": 253,
+      "sha256": "cf5aa0359b9f4050819a3032c707d3107ce64c57abf1267b248712ff8b4f4a2a"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/stanet/train_manifest.jsonl",
+      "bytes": 18336,
+      "sha256": "58fd6ef8e5fbee959b2c2cf12d630cd35bbf1e9420f10df1d5f2be9de22f8fd4"
+    },
+    {
+      "file": "work/runs/levir_baseline_matrix_20ep/stanet/val_manifest.jsonl",
+      "bytes": 4360,
+      "sha256": "78487df74e7edb952ec8ef9024cf22b1e15a203d8e8cd8ec78a1cdf5967c80ef"
+    },
+    {
+      "file": "work/runs/levir_full_test128_rich_metrics_20ep/bit.json",
+      "bytes": 1196,
+      "sha256": "c2007b1929cbfbd3db3dbe7b6335efbf1fe21c1695bdd53b73b37a1625e47b14"
+    },
+    {
+      "file": "work/runs/levir_full_test128_rich_metrics_20ep/bit.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "work/runs/levir_full_test128_rich_metrics_20ep/bit.stdout",
+      "bytes": 1196,
+      "sha256": "c2007b1929cbfbd3db3dbe7b6335efbf1fe21c1695bdd53b73b37a1625e47b14"
+    },
+    {
+      "file": "work/runs/levir_full_test128_rich_metrics_20ep/changeformer.json",
+      "bytes": 1217,
+      "sha256": "73e0f4f07cdba0a3817b9b195aa03f28e5e66763c2c20daf9010e8d6a49fe10c"
+    },
+    {
+      "file": "work/runs/levir_full_test128_rich_metrics_20ep/changeformer.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "work/runs/levir_full_test128_rich_metrics_20ep/changeformer.stdout",
+      "bytes": 1217,
+      "sha256": "73e0f4f07cdba0a3817b9b195aa03f28e5e66763c2c20daf9010e8d6a49fe10c"
+    },
+    {
+      "file": "work/runs/levir_full_test128_rich_metrics_20ep/dsifn.json",
+      "bytes": 1199,
+      "sha256": "9f0fc2500a46c384a7e5dd00008a83940437cf3f3f38ac7c9dedb2e02c2aada4"
+    },
+    {
+      "file": "work/runs/levir_full_test128_rich_metrics_20ep/dsifn.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "work/runs/levir_full_test128_rich_metrics_20ep/dsifn.stdout",
+      "bytes": 1199,
+      "sha256": "9f0fc2500a46c384a7e5dd00008a83940437cf3f3f38ac7c9dedb2e02c2aada4"
+    },
+    {
+      "file": "work/runs/levir_full_test128_rich_metrics_20ep/fc_ef.json",
+      "bytes": 1198,
+      "sha256": "752e9e243ec10d698d37c5313570166b4aa388c26df831c7f29a9a48d5a93ca8"
+    },
+    {
+      "file": "work/runs/levir_full_test128_rich_metrics_20ep/fc_ef.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "work/runs/levir_full_test128_rich_metrics_20ep/fc_ef.stdout",
+      "bytes": 1198,
+      "sha256": "752e9e243ec10d698d37c5313570166b4aa388c26df831c7f29a9a48d5a93ca8"
+    },
+    {
+      "file": "work/runs/levir_full_test128_rich_metrics_20ep/fc_siam_conc.json",
+      "bytes": 1216,
+      "sha256": "ff4c8e60dc0b4ba267af1b3e6e6bf0d93873ce7b117da576c7ea47cc6aa054ff"
+    },
+    {
+      "file": "work/runs/levir_full_test128_rich_metrics_20ep/fc_siam_conc.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "work/runs/levir_full_test128_rich_metrics_20ep/fc_siam_conc.stdout",
+      "bytes": 1216,
+      "sha256": "ff4c8e60dc0b4ba267af1b3e6e6bf0d93873ce7b117da576c7ea47cc6aa054ff"
+    },
+    {
+      "file": "work/runs/levir_full_test128_rich_metrics_20ep/fc_siam_diff.json",
+      "bytes": 1215,
+      "sha256": "73fa1b797a2488ebe6dddfc57b8f155b73732886119989be7f570bd76995ee05"
+    },
+    {
+      "file": "work/runs/levir_full_test128_rich_metrics_20ep/fc_siam_diff.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "work/runs/levir_full_test128_rich_metrics_20ep/fc_siam_diff.stdout",
+      "bytes": 1215,
+      "sha256": "73fa1b797a2488ebe6dddfc57b8f155b73732886119989be7f570bd76995ee05"
+    },
+    {
+      "file": "work/runs/levir_full_test128_rich_metrics_20ep/lightcdnet.json",
+      "bytes": 1212,
+      "sha256": "c3e3ec947f1a344a5ccd235e05274b0eecc251ecf8bd510a8ab6ed7c47cd2a61"
+    },
+    {
+      "file": "work/runs/levir_full_test128_rich_metrics_20ep/lightcdnet.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "work/runs/levir_full_test128_rich_metrics_20ep/lightcdnet.stdout",
+      "bytes": 1212,
+      "sha256": "c3e3ec947f1a344a5ccd235e05274b0eecc251ecf8bd510a8ab6ed7c47cd2a61"
+    },
+    {
+      "file": "work/runs/levir_full_test128_rich_metrics_20ep/reglob_cd.json",
+      "bytes": 1238,
+      "sha256": "0e004984d8688cde5366c75d41b0f5c159c46ba182709063e1d36795d96be037"
+    },
+    {
+      "file": "work/runs/levir_full_test128_rich_metrics_20ep/reglob_cd.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "work/runs/levir_full_test128_rich_metrics_20ep/reglob_cd.stdout",
+      "bytes": 1239,
+      "sha256": "99909f0ebee20ff84a6fb45380ae4affa0fb70df3167eadc1613c490166cf2ba"
+    },
+    {
+      "file": "work/runs/levir_full_test128_rich_metrics_20ep/runner.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "work/runs/levir_full_test128_rich_metrics_20ep/runner.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "work/runs/levir_full_test128_rich_metrics_20ep/snunet32.json",
+      "bytes": 1210,
+      "sha256": "54627d5232e0b1d812cd8028f0b7ef8ac6fcdb30687cda910a8ec4b038dbe0bf"
+    },
+    {
+      "file": "work/runs/levir_full_test128_rich_metrics_20ep/snunet32.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "work/runs/levir_full_test128_rich_metrics_20ep/snunet32.stdout",
+      "bytes": 1210,
+      "sha256": "54627d5232e0b1d812cd8028f0b7ef8ac6fcdb30687cda910a8ec4b038dbe0bf"
+    },
+    {
+      "file": "work/runs/levir_full_test128_rich_metrics_20ep/stanet.json",
+      "bytes": 1201,
+      "sha256": "14003e72736c5f425b109c0d1985ba3847f14491080abd1c27c4ef17aa88c8f5"
+    },
+    {
+      "file": "work/runs/levir_full_test128_rich_metrics_20ep/stanet.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "work/runs/levir_full_test128_rich_metrics_20ep/stanet.stdout",
+      "bytes": 1201,
+      "sha256": "14003e72736c5f425b109c0d1985ba3847f14491080abd1c27c4ef17aa88c8f5"
+    },
+    {
+      "file": "work/runs/reglob_levir_smoke_20ep/best.pt",
+      "bytes": 1180308,
+      "sha256": "3b316653ca979504e836adda561590f660504ab8ca3af865127041db30828974"
+    },
+    {
+      "file": "work/runs/reglob_levir_smoke_20ep/config.json",
+      "bytes": 336,
+      "sha256": "ee6114e876f4f1aa44ff736f78944b26bead2770607fa6edfcce376557421323"
+    },
+    {
+      "file": "work/runs/reglob_levir_smoke_20ep/metrics.jsonl",
+      "bytes": 12844,
+      "sha256": "4f38b2fd97c0f2846857e0d66e88971e8f5495bec37494d26160856d31ad42e8"
+    },
+    {
+      "file": "work/runs/reglob_levir_smoke_20ep/run_status.json",
+      "bytes": 16472,
+      "sha256": "d1b499c6182eba08eedaa6279f570162ecaeab16996c04234613f3cb277cf999"
+    },
+    {
+      "file": "work/runs/reglob_levir_smoke_20ep/train_manifest.jsonl",
+      "bytes": 18336,
+      "sha256": "58fd6ef8e5fbee959b2c2cf12d630cd35bbf1e9420f10df1d5f2be9de22f8fd4"
+    },
+    {
+      "file": "work/runs/reglob_levir_smoke_20ep/val_manifest.jsonl",
+      "bytes": 4360,
+      "sha256": "78487df74e7edb952ec8ef9024cf22b1e15a203d8e8cd8ec78a1cdf5967c80ef"
+    },
+    {
+      "file": "work/runs/reglob_levir_smoke_20ep.stdout",
+      "bytes": 16473,
+      "sha256": "218122b577c75d22a0dd7069e68722e38ef50e2596b13748d74baceba90f132b"
+    },
+    {
+      "file": "work/runs/reglob_levir_smoke_20ep.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "file_count": 113
+}

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+runs/
+outputs/
+work/
+data/processed/
+data/raw/
+*.pt
+*.pth
+*.safetensors
+.DS_Store

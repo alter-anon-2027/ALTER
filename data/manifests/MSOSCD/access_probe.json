@@ -1,0 +1,12 @@
+{
+  "dataset": "MSOSCD",
+  "checked_utc": "2026-11-19",
+  "details": {
+    "official_page": "https://github.com/Lihy256/MSCDUnet",
+    "archive_url": "https://drive.usercontent.google.com/download?id=1iFp3jMFYwbk0iP4rN3hCIUwmnNxmDewz&export=download&confirm=t",
+    "archive": "mscdunet.zip",
+    "expected_bytes": 4010320264,
+    "expected_layout": "SAR/ and OPT/ with split metadata for MSOSCD and MSBC",
+    "status": "downloaded_archive_extraction_pending"
+  }
+}

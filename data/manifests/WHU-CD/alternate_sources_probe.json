@@ -1,0 +1,27 @@
+{
+  "dataset": "WHU-CD",
+  "checked_utc": "2026-11-19",
+  "official_page": "https://gpcv.whu.edu.cn/data/building_dataset.html",
+  "official_archives": {
+    "train.zip": 8249745683,
+    "validation.zip": 1652636986,
+    "test.zip": 6027523194,
+    "annotation.zip": 17979029
+  },
+  "official_probe": {
+    "image_archive_http_status": "403_or_provider_blocked_in_current_probe",
+    "archive_bytes_verified": false
+  },
+  "alternate_catalog": {
+    "persistent_id": "doi:10.7910/DVN/C5MTA1",
+    "catalog_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/C5MTA1",
+    "api_url": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/C5MTA1",
+    "catalog_description": "WHU-CD cropped to 256x256 patches with an 8:1:1 split",
+    "api_http_status": 403,
+    "archive_bytes": null,
+    "sha256": null
+  },
+  "status": "large_or_provider_blocked_no_verified_image_archive",
+  "split_status": "catalog_description_only_not_verified",
+  "note": "The existing verified annotation archive is insufficient for image baselines. The catalog entry is retained as a lead, not treated as a usable mirror."
+}

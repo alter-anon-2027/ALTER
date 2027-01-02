@@ -1,0 +1,22 @@
+{
+  "dataset": "MSBC",
+  "archive": "data/raw/MSOSCD_MSBC/archives/mscdunet.zip",
+  "sha256": "2f144e314a0dd77de52d7770a35ba85a079d204eb70172b1553a25e7d547b459",
+  "archive_bytes": 4010320264,
+  "container": "RAR5 despite .zip suffix",
+  "splits": {
+    "train": 3226,
+    "test": 529
+  },
+  "modalities": [
+    "opt",
+    "ori_sar",
+    "sar",
+    "rgb1",
+    "rgb2",
+    "label"
+  ],
+  "path_root": "Dataset/MSBC",
+  "status": "archive_verified_split_layout_verified_pending_pixel_extraction",
+  "split_policy": "use archive train/val/test directories; preserve modality and scene ids before tiling"
+}

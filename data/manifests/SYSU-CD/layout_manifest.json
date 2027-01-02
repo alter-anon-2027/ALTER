@@ -1,0 +1,23 @@
+{
+  "dataset": "SYSU-CD",
+  "root": "data/raw/SYSU-CD-third-party/ericyu_SYSU_CD_fa1aa2f7a050b015a03417b2ac45c34506c031b8/smoke_subset_64_16_16",
+  "source": "third-party Hugging Face community conversion",
+  "splits": {
+    "train": {
+      "A": 64,
+      "B": 64,
+      "label": 64
+    },
+    "val": {
+      "A": 16,
+      "B": 16,
+      "label": 16
+    },
+    "test": {
+      "A": 16,
+      "B": 16,
+      "label": 16
+    }
+  },
+  "official_provenance": false
+}

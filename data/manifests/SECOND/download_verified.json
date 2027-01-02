@@ -1,0 +1,17 @@
+{
+  "url": "https://drive.usercontent.google.com/download?id=1QlAdzrHpfBIOZ6SK78yHF2i1u6tikmBc&export=download&confirm=t",
+  "output": "data/raw/SECOND/archives/second.zip",
+  "bytes": 2406111691,
+  "sha256": "5ee2a82b5824b3f5e3c5bfaf018835862e7623993ff9ac5ce57fd11fcfad2b4e",
+  "content_range": "",
+  "downloaded_at_epoch": 1795096586,
+  "extraction_root": "data/raw/SECOND/staging",
+  "archive_type": "RAR4/5 container despite .zip filename",
+  "counts": {
+    "im1": 2968,
+    "im2": 2968,
+    "label1": 2968,
+    "label2": 2968
+  },
+  "split_status": "official split metadata not present in archive; no benchmark metrics until scene-level split is verified"
+}

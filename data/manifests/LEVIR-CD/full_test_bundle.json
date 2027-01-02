@@ -1,0 +1,21 @@
+{
+  "dataset": "LEVIR-CD",
+  "split": "test",
+  "count": 128,
+  "source": "official LEVIR-CD layout materialized on E",
+  "bundle": "data/raw/LEVIR-CD/test_bundle.zip",
+  "bytes": 524120781,
+  "sha256": "bda14a6a675c8a551c36f2ba311ee1ae31fef97279d0c3741914a1f5efe11ac9",
+  "layout": "A/B/label plus list/test.txt",
+  "resized_bundle": "data/raw/LEVIR-CD/test_full128_bundle.zip",
+  "resized_bytes": 9411829,
+  "resized_sha256": "5807ad9dc027be72616dc52b6dd5157bb0c4b1c155ae8e3098a3891505f4c87d",
+  "resized_layout": "A/B/label resized to 128x128 plus list/test.txt",
+  "node_b_resized_layout": "./work/LEVIR-CD-full-test/layout128",
+  "node_b_resized_file_count": 386,
+  "node_b_list_count": 128,
+  "purpose": "full official test split transfer to node_b for inference-only benchmark-scale evaluation",
+  "training_scope": "checkpoint trained on the declared 64/16 smoke subset; test evaluation is reported with this limitation",
+  "partial_transfer_evidence": "./work/LEVIR-CD-full-test/test_bundle.zip",
+  "partial_transfer_status": "stopped after partial transfer; retained as failed transfer evidence"
+}

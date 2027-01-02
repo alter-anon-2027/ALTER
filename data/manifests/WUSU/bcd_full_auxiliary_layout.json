@@ -1,0 +1,26 @@
+{
+  "dataset": "WUSU",
+  "track": "publisher BCD auxiliary binary change detection",
+  "semantic_warning": "This is an auxiliary BCD threshold track, not semantic SCD.",
+  "source_archive_sha256": "b63dc117a755ae393385183c4d7267cb4c8350c4c02b0d0e5a186732bb3d0e97",
+  "materializer": "scripts/materialize_wusu_bcd_full.py",
+  "size": 128,
+  "split_policy": "publisher train BCD pairs sorted by site/transition/tile with every tenth train record held out for validation; publisher test records retained",
+  "filename_policy": "prefix train_, val_, or test_ to prevent reused publisher tile stems from overwriting across branches",
+  "splits": {
+    "train": 1004,
+    "val": 112,
+    "test": 1116
+  },
+  "materialized_counts_per_modality": {
+    "A": 2232,
+    "B": 2232,
+    "label": 2232
+  },
+  "layout_manifest_sha256": {
+    "e_drive": "226abfd0a4d810a1dd850bd8c7c9b27cfc27282839292df2b5681b358605c8f1",
+    "node_b": "c652ccc955a8a3c6a610a98ebfb3ea0127e82345d3d11dd6b52d5e129c5c4325"
+  },
+  "collision_probe": "The earlier unprefixed layout and its 20-epoch runs are retained under collision-probe paths and excluded.",
+  "created_utc": "2026-11-20T05:31:01.873081+00:00"
+}

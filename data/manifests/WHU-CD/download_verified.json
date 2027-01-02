@@ -1,0 +1,16 @@
+{
+  "dataset": "WHU-CD",
+  "official_page": "https://gpcv.whu.edu.cn/data/building_dataset.html",
+  "annotation_archive": {
+    "path": "data/raw/WHU-CD/archives/annotation.zip",
+    "bytes": 17979029,
+    "sha256": "6149d69d0dd6ed581009cc4862f000486b3197f8003cffe8b660b774402d618a"
+  },
+  "image_archives": {
+    "train.zip": 8249745683,
+    "validation.zip": 1652636986,
+    "test.zip": 6027523194
+  },
+  "status": "annotation_verified_image_archives_deferred_due_to_size",
+  "note": "GET requires official page Referer; annotation downloaded with curl. Annotation alone cannot support image baseline."
+}

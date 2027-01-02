@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "default_integer_scale": {"uint8": 255, "uint16": 65535, "other_integer": "explicit_input_scale_required"},
+  "float_inputs": "must_declare_input_scale_when_abs_value_exceeds_1",
+  "timestamp_sharing": "same_scale_mean_std_and_modality_adapter_for_t1_t2",
+  "current_layouts": {
+    "LEVIR-CD": {"protocol": "rgb_control", "channels": 3, "dtype": "uint8", "scale": 255},
+    "WHU-CD": {"protocol": "rgb_control", "channels": 3, "dtype": "uint8", "scale": 255},
+    "SYSU-CD": {"protocol": "rgb_control", "channels": 3, "dtype": "uint8", "scale": 255},
+    "SECOND": {"protocol": "rgb_exploratory", "channels": 3, "dtype": "uint8", "scale": 255},
+    "WUSU": {"protocol": "auxiliary_rgb_or_four_band", "channels": "manifest_declared", "scale": "manifest_declared"},
+    "MSOSCD": {"protocol": "rgb_control_layout", "channels": 3, "dtype": "uint8", "scale": 255, "multisource_gate": "open"},
+    "MSBC": {"protocol": "rgb_control_layout", "channels": 3, "dtype": "uint8", "scale": 255, "multisource_gate": "open"}
+  },
+  "policy": "Do not describe an RGB control layout as a multisource result. A multisource row requires source-specific channel counts, explicit scaling, a shared modality adapter, and missing-source stress evaluation."
+}

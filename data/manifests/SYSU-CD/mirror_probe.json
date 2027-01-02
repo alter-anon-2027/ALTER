@@ -1,0 +1,31 @@
+{
+  "dataset": "SYSU-CD",
+  "checked_utc": "2026-11-19",
+  "official_repository": "https://github.com/liumency/SYSU-CD",
+  "official_baidu": "https://pan.baidu.com/s/15lQPG_hXZbLp91VywwcT7Q",
+  "official_onedrive": "https://mail2sysueducn-my.sharepoint.com/:f:/g/personal/liumx23_mail2_sysu_edu_cn/Emgc0jtEcshAnRkgq1ZTE9AB-kfXzSEzU_PAQ-5YF8Neaw?e=IhVeeZ",
+  "alternate_baidu": "https://pan.baidu.com/s/1E2Q0BrnWqR2Fkxj5LRRU7A",
+  "alternate_google_drive": "https://drive.google.com/file/d/1MYEf67kO72avJWik1Dtlm3h9RWrSQQLo/view?usp=sharing",
+  "probes": {
+    "official_onedrive": "redirects_to_microsoft_login",
+    "alternate_google_drive_http_status": 404,
+    "official_baidu_page_status": 200,
+    "alternate_baidu_page_status": 200,
+    "official_baidu_verify": "errno=2",
+    "alternate_baidu_verify": "errno=2"
+  },
+  "published_layout": {
+    "pairs": 20000,
+    "patch_size_px": [
+      256,
+      256
+    ],
+    "ground_sample_distance_m": 0.5,
+    "region": "Hong Kong"
+  },
+  "archive_bytes": null,
+  "sha256": null,
+  "status": "provider_blocked_no_verified_archive",
+  "split_status": "official_dataset_description_only_not_locally_verified",
+  "note": "The repository describes the dataset and provider links, but no image archive or official split was retrieved. No baseline was run without actual pixels."
+}

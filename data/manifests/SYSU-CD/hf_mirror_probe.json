@@ -1,0 +1,122 @@
+{
+  "dataset": "SYSU-CD",
+  "source": "third-party-converted-HuggingFace",
+  "repository": "https://huggingface.co/datasets/ericyu/SYSU_CD",
+  "revision": "fa1aa2f7a050b015a03417b2ac45c34506c031b8",
+  "checked_utc": "2026-11-19",
+  "dataset_card": "README declares imageA/imageB/label images and train=12000,val=4000,test=4000",
+  "files": [
+    {
+      "path": "data/test-00000-of-00003-64a36a60d556358d.parquet",
+      "bytes": 397112381,
+      "etag": "32ce7f400629af700f030bcd1f22c79c84c81e132bcd70cd13360616fd99e84c",
+      "http_status": 200,
+      "xet_oid": "1e60d11416b5b6824881e227de69ecb9b79a3b2474c7472240dedb7d5c121617",
+      "api_size": 397112381
+    },
+    {
+      "path": "data/test-00001-of-00003-8fa8df86ea2b8fcc.parquet",
+      "bytes": 387931568,
+      "etag": "9173766fc8fb16ec582058c5df54bac5c13461931224f09d015b2803d0a1be46",
+      "http_status": 200,
+      "xet_oid": "87255cfb42974ddd573eb970ee6a40311365e2378cf59e36fe6160ed59f23f6b",
+      "api_size": 387931568
+    },
+    {
+      "path": "data/test-00002-of-00003-54d45d93442e482d.parquet",
+      "bytes": 381517344,
+      "etag": "b08cdfc3878ff2578b86308830ad2065c1a8310b1690107a5fa22c571ddfd738",
+      "http_status": 200,
+      "xet_oid": "4f347be696403fea9fb3801ed0bb7befe1f806bb7ff3e93ee2945037bec9fec7",
+      "api_size": 381517344
+    },
+    {
+      "path": "data/train-00000-of-00007-969116bcee0b5732.parquet",
+      "bytes": 494708722,
+      "etag": "4c21456d438cd8900c7e9a9a6576d5741ec14e0ad28d18fce7a947a993233bac",
+      "http_status": 200,
+      "xet_oid": "6c6247dc4950b2f09adf3d4f70ef3122d3e7fe90b7584255b7ab97cdc4248cff",
+      "api_size": 494708722
+    },
+    {
+      "path": "data/train-00001-of-00007-f489af38b4f670d8.parquet",
+      "bytes": 511937807,
+      "etag": "710fb481de9bc453489f15cd6a5f12598c145df2037d6723ce208edd01ca3c88",
+      "http_status": 200,
+      "xet_oid": "5a3efed888b0060314159d9c116da3eb578f8810067ff2a91b4fb334285e630e",
+      "api_size": 511937807
+    },
+    {
+      "path": "data/train-00002-of-00007-dc1903b0c427707b.parquet",
+      "bytes": 506539231,
+      "etag": "4d7b38a1cca66bb1287b1141356794b192f2bdd821a736d64f4130b9a7aa9718",
+      "http_status": 200,
+      "xet_oid": "75e3109c09ae8c6904b61009f589f70fa951ce36f7a9712e560de9cdae66e9b8",
+      "api_size": 506539231
+    },
+    {
+      "path": "data/train-00003-of-00007-529ea68abbd28375.parquet",
+      "bytes": 507230926,
+      "etag": "606c173d1837836d773ebca12117dc77fb08cf285d46c46c4d73b03902e09698",
+      "http_status": 200,
+      "xet_oid": "63056cd2a1cbeb00706edb99542cf2167866790b0601cdcef16bd4dfd77ca2c0",
+      "api_size": 507230926
+    },
+    {
+      "path": "data/train-00004-of-00007-1de5af15b82ff9f4.parquet",
+      "bytes": 481584647,
+      "etag": "1d414ef60767fd2149f74cc4312c2a086e1ed8d0e14a6c71607fb980861ee551",
+      "http_status": 200,
+      "xet_oid": "7dcac9551741d83bdf6fd30bda0fbce7707d6aad4ca7fbe7e8db704b19ffe4cb",
+      "api_size": 481584647
+    },
+    {
+      "path": "data/train-00005-of-00007-3e5f9ce74d4cac91.parquet",
+      "bytes": 485877324,
+      "etag": "613a81c972848ef7c038f4b3aeb4bcb41b345cf9443c02ecc6f04c7e5c2f5538",
+      "http_status": 200,
+      "xet_oid": "780efba2bd8262b9f958e0436b14b02c6338cd005494aaa6d07365d2988fed5e",
+      "api_size": 485877324
+    },
+    {
+      "path": "data/train-00006-of-00007-b06286578236245c.parquet",
+      "bytes": 496539261,
+      "etag": "0ab94add89bf2b00874ae1cafb282e051c0cc35142d779bd11a95834fcea597f",
+      "http_status": 200,
+      "xet_oid": "c0842f7db5258a518280ad2c7fcc1f281f7b7cf8eb25d30f5d64bbdf319e8ba6",
+      "api_size": 496539261
+    },
+    {
+      "path": "data/val-00000-of-00003-d66043eece2e3354.parquet",
+      "bytes": 389912560,
+      "etag": "64b65ed7ab0968e096bfd86b2f20fc6034902c9075926e920bfc573d7ba25df0",
+      "http_status": 200,
+      "xet_oid": "8c1b8b673b88e973a0a8860cf5d85631585ebc3b251a8223e760e2f7bb3dede2",
+      "api_size": 389912560
+    },
+    {
+      "path": "data/val-00001-of-00003-5ae424f1f1e1475f.parquet",
+      "bytes": 391611517,
+      "etag": "110a0de29d832625c1ea8b8a9cd6eb47265f617f9388beeb5bf500aed279f52a",
+      "http_status": 200,
+      "xet_oid": "51297873047103bc8cf35889bb2f2d49431df945fcb5606a0d3a794003397305",
+      "api_size": 391611517
+    },
+    {
+      "path": "data/val-00002-of-00003-5ba1cd52c707cf86.parquet",
+      "bytes": 381629996,
+      "etag": "cfb67e1b232ca26bda5cc0cc44eb9eed7c1e0b3cc4db58b0afa19334deedcaf9",
+      "http_status": 200,
+      "xet_oid": "67fd23fc3bfff06e07265891acb5374b4e97eab2b2a8146526d3791e5997540d",
+      "api_size": 381629996
+    }
+  ],
+  "downloaded_local": {
+    "train-00000-of-00007-969116bcee0b5732.parquet": "data/raw/SYSU-CD-third-party/ericyu_SYSU_CD_fa1aa2f7a050b015a03417b2ac45c34506c031b8/parquet/train-00000-of-00007-969116bcee0b5732.parquet",
+    "val-00000-of-00003-d66043eece2e3354.parquet": "data/raw/SYSU-CD-third-party/ericyu_SYSU_CD_fa1aa2f7a050b015a03417b2ac45c34506c031b8/parquet/val-00000-of-00003-d66043eece2e3354.parquet",
+    "test-00000-of-00003-64a36a60d556358d.parquet": "data/raw/SYSU-CD-third-party/ericyu_SYSU_CD_fa1aa2f7a050b015a03417b2ac45c34506c031b8/parquet/test-00000-of-00003-64a36a60d556358d.parquet"
+  },
+  "status": "third_party_full_split_metadata_and_smoke_materialized",
+  "split_status": "declared_train_12000_val_4000_test_4000_but_local_smoke_64_16_16_only",
+  "official_provenance": "not claimed; source is a community conversion with minimal dataset card"
+}

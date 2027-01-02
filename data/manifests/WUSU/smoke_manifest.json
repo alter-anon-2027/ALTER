@@ -1,0 +1,99 @@
+{
+  "provider": "google_drive",
+  "folder_id": "1J9-BNenq46mPPi8GN1g88BQ2uT5DMehh",
+  "selected": {
+    "test/HS/change/BCD/HS1516_0.tif": "1Ax1SK4Sxujg4Px9tsrhDj4lrh6PboP39",
+    "test/HS/class/HS15_0.tif": "1uut13KsviUh_cv3nsvsPfQw_-VoESgCD",
+    "test/HS/imgs/HS15_0.tif": "13ekHwA4nncZDY46nym9XEiaeOzuVsxOE",
+    "train/HS/change/BCD/HS1516_0.tif": "1NJ0y395X-rvWNldaqKthrskyfTB_xOax",
+    "train/HS/change/SCD/HS1618_0.tif": "1GhNM1_cPk15M21P190ALvBJEX0vwDv5U",
+    "train/HS/class/HS15_0.tif": "1_uKINNiORgQysUX8km_cLYJ6Z6waxyWQ",
+    "train/HS/imgs/HS15_0.tif": "1ZCtMzbBr48t22Wo-gQQhdQrkee3HN7-j",
+    "train/HS/imgs/HS18_0.tif": "1xst-UfktU1DP_OhwDLZoLXdPyHSNYljz",
+    "train/JA/change/BCD/JA1516_0.tif": "1AYAw6ZbCKf2HKzfIcyDV0ENIhmovBluu",
+    "train/JA/change/SCD/JA1618_0.tif": "1QiH0twFuWaywF5aJiRpQPt9juMh5l5Wf",
+    "train/JA/class/JA15_0.tif": "1rKY93BhYob-4wNA6SgN2W4kro8rSR8vz",
+    "train/JA/imgs/JA15_0.tif": "1UZViWsdXw7rn41cs9AAzI6ViXJ3Fhyk_",
+    "train/JA/imgs/JA18_0.tif": "1lnj_BH5R_eYtSWJuoasVNdJnn8m1OAdG"
+  },
+  "files": [
+    {
+      "path": "test/HS/change/BCD/HS1516_0.tif",
+      "local": "data/raw/WUSU_smoke/test_HS_change_BCD_HS1516_0.tif",
+      "size": 18732,
+      "sha256": "5d682895b5eefaae8cc58a21dd276ac801894ad2a558a0249fa9b5d5beff77f7"
+    },
+    {
+      "path": "test/HS/class/HS15_0.tif",
+      "local": "data/raw/WUSU_smoke/test_HS_class_HS15_0.tif",
+      "size": 23010,
+      "sha256": "6b48327cfc72e0c0dcc67e8b6ba757af2d98c8446feebb33d5404168e7d96d3d"
+    },
+    {
+      "path": "test/HS/imgs/HS15_0.tif",
+      "local": "data/raw/WUSU_smoke/test_HS_imgs_HS15_0.tif",
+      "size": 962846,
+      "sha256": "1346fe8d026a76f159ca614a66ce507c4c73582d78e20b8f764d88959d528f4d"
+    },
+    {
+      "path": "train/HS/change/BCD/HS1516_0.tif",
+      "local": "data/raw/WUSU_smoke/train_HS_change_BCD_HS1516_0.tif",
+      "size": 18420,
+      "sha256": "3c5ccc7894550d7a5349d4543ab665e4a779c26ff97329842479f902c5896d2d"
+    },
+    {
+      "path": "train/HS/change/SCD/HS1618_0.tif",
+      "local": "data/raw/WUSU_smoke/train_HS_change_SCD_HS1618_0.tif",
+      "size": 19146,
+      "sha256": "995e4cbb07cece9c36e75e870e744f3798bca8cadcdf00a0b77ce37832b069b8"
+    },
+    {
+      "path": "train/HS/class/HS15_0.tif",
+      "local": "data/raw/WUSU_smoke/train_HS_class_HS15_0.tif",
+      "size": 21168,
+      "sha256": "0324f45b3eff33358d03a431dd33d0f0ab4c81368d74eec862acd2996fc4bb11"
+    },
+    {
+      "path": "train/HS/imgs/HS15_0.tif",
+      "local": "data/raw/WUSU_smoke/train_HS_imgs_HS15_0.tif",
+      "size": 1015236,
+      "sha256": "ac5e25478e498f5b95f726cab2f1b7202c0895dd5ca26137120e29c0622ab647"
+    },
+    {
+      "path": "train/HS/imgs/HS18_0.tif",
+      "local": "data/raw/WUSU_smoke/train_HS_imgs_HS18_0.tif",
+      "size": 1075614,
+      "sha256": "0086da1902af72895d6b66a0cbd85c438a083d0b9c734b0b5af17e092ab27ccd"
+    },
+    {
+      "path": "train/JA/change/BCD/JA1516_0.tif",
+      "local": "data/raw/WUSU_smoke/train_JA_change_BCD_JA1516_0.tif",
+      "size": 16154,
+      "sha256": "be5e1647e627d22d227e75ae9805f495a826215dc83f1271dc14e25dced2f7f3"
+    },
+    {
+      "path": "train/JA/change/SCD/JA1618_0.tif",
+      "local": "data/raw/WUSU_smoke/train_JA_change_SCD_JA1618_0.tif",
+      "size": 16286,
+      "sha256": "9dd2b15251a87cbe0ff1d705df332814fd3acfcc592669d39fbe2435b50673fd"
+    },
+    {
+      "path": "train/JA/class/JA15_0.tif",
+      "local": "data/raw/WUSU_smoke/train_JA_class_JA15_0.tif",
+      "size": 17814,
+      "sha256": "cb07100137e46ad2a9ddba4febb9876cad55aed9d1e4abac3a248230f98b8ca6"
+    },
+    {
+      "path": "train/JA/imgs/JA15_0.tif",
+      "local": "data/raw/WUSU_smoke/train_JA_imgs_JA15_0.tif",
+      "size": 970416,
+      "sha256": "175a1c68974da679c8fa886fc4867accc668b3dcdf8c8cc1d1277460a8c2ac56"
+    },
+    {
+      "path": "train/JA/imgs/JA18_0.tif",
+      "local": "data/raw/WUSU_smoke/train_JA_imgs_JA18_0.tif",
+      "size": 1035804,
+      "sha256": "aa549c97d53ba0db4f6ffb8d2aa99fbba99ee14c8e14bb55890c84b09aa70338"
+    }
+  ]
+}

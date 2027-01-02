@@ -1,0 +1,60 @@
+{
+  "dataset": "WUSU",
+  "track": "binary BCD loader smoke derived from official tri-temporal semantic tree",
+  "source_root": "data/raw/WUSU_smoke",
+  "split_policy": "one distinct published tile per split; val uses a JA train-directory tile because only representative smoke files are materialized",
+  "records": [
+    {
+      "split": "train",
+      "sample_id": "HS1516_0",
+      "source": {
+        "before": "data/raw/WUSU_smoke/train_HS_imgs_HS15_0.tif",
+        "after": "data/raw/WUSU_smoke/train_HS_imgs_HS18_0.tif",
+        "label": "data/raw/WUSU_smoke/train_HS_change_BCD_HS1516_0.tif",
+        "before_sha256": "ac5e25478e498f5b95f726cab2f1b7202c0895dd5ca26137120e29c0622ab647",
+        "after_sha256": "0086da1902af72895d6b66a0cbd85c438a083d0b9c734b0b5af17e092ab27ccd",
+        "label_sha256": "3c5ccc7894550d7a5349d4543ab665e4a779c26ff97329842479f902c5896d2d"
+      },
+      "derived": {
+        "before": "data/raw/WUSU_bcd_smoke/A/HS1516_0.npy",
+        "after": "data/raw/WUSU_bcd_smoke/B/HS1516_0.npy",
+        "label": "data/raw/WUSU_bcd_smoke/label/HS1516_0.npy"
+      }
+    },
+    {
+      "split": "val",
+      "sample_id": "JA1516_0",
+      "source": {
+        "before": "data/raw/WUSU_smoke/train_JA_imgs_JA15_0.tif",
+        "after": "data/raw/WUSU_smoke/train_JA_imgs_JA18_0.tif",
+        "label": "data/raw/WUSU_smoke/train_JA_change_BCD_JA1516_0.tif",
+        "before_sha256": "175a1c68974da679c8fa886fc4867accc668b3dcdf8c8cc1d1277460a8c2ac56",
+        "after_sha256": "aa549c97d53ba0db4f6ffb8d2aa99fbba99ee14c8e14bb55890c84b09aa70338",
+        "label_sha256": "be5e1647e627d22d227e75ae9805f495a826215dc83f1271dc14e25dced2f7f3"
+      },
+      "derived": {
+        "before": "data/raw/WUSU_bcd_smoke/A/JA1516_0.npy",
+        "after": "data/raw/WUSU_bcd_smoke/B/JA1516_0.npy",
+        "label": "data/raw/WUSU_bcd_smoke/label/JA1516_0.npy"
+      }
+    },
+    {
+      "split": "test",
+      "sample_id": "HS1516_test_0",
+      "source": {
+        "before": "data/raw/WUSU_smoke/test_HS_imgs_HS15_0.tif",
+        "after": "data/raw/WUSU_smoke/test_HS_imgs_HS15_0.tif",
+        "label": "data/raw/WUSU_smoke/test_HS_change_BCD_HS1516_0.tif",
+        "before_sha256": "1346fe8d026a76f159ca614a66ce507c4c73582d78e20b8f764d88959d528f4d",
+        "after_sha256": "1346fe8d026a76f159ca614a66ce507c4c73582d78e20b8f764d88959d528f4d",
+        "label_sha256": "5d682895b5eefaae8cc58a21dd276ac801894ad2a558a0249fa9b5d5beff77f7"
+      },
+      "derived": {
+        "before": "data/raw/WUSU_bcd_smoke/A/HS1516_test_0.npy",
+        "after": "data/raw/WUSU_bcd_smoke/B/HS1516_test_0.npy",
+        "label": "data/raw/WUSU_bcd_smoke/label/HS1516_test_0.npy"
+      }
+    }
+  ],
+  "warning": "This is a loader/optimization smoke subset, not an official WUSU benchmark split or semantic SCD result."
+}

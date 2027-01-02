@@ -1,0 +1,12 @@
+{
+  "url": "https://drive.usercontent.google.com/download?id=1iFp3jMFYwbk0iP4rN3hCIUwmnNxmDewz&export=download&confirm=t",
+  "output": "data/raw/MSOSCD_MSBC/archives/mscdunet.zip",
+  "bytes": 4010320264,
+  "sha256": "2f144e314a0dd77de52d7770a35ba85a079d204eb70172b1553a25e7d547b459",
+  "content_range": "bytes 3338665984-4010320263/4010320264",
+  "downloaded_at_epoch": 1795096831,
+  "dataset": "MSOSCD/MSBC",
+  "extraction_root": "data/raw/MSOSCD_MSBC/staging",
+  "archive_type": "RAR container despite .zip filename",
+  "split_status": "pending extraction inspection"
+}

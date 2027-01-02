@@ -1,0 +1,14 @@
+{
+  "dataset": "WHU-CD",
+  "checked_utc": "2026-11-19",
+  "details": {
+    "official_page": "https://gpcv.whu.edu.cn/data/building_dataset.html",
+    "archive_head_sizes": {
+      "train.zip": 8249745683,
+      "validation.zip": 1652636986,
+      "test.zip": 6027523194,
+      "annotation.zip": 17979029
+    },
+    "status": "manifest_only_large_archives"
+  }
+}\n

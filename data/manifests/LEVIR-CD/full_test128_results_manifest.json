@@ -1,0 +1,195 @@
+{
+  "dataset": "LEVIR-CD",
+  "split": "test",
+  "scene_count": 128,
+  "resolution": [
+    128,
+    128
+  ],
+  "bundle": {
+    "path": "data/raw/LEVIR-CD/test_full128_bundle.zip",
+    "bytes": 9411829,
+    "sha256": "5807ad9dc027be72616dc52b6dd5157bb0c4b1c155ae8e3098a3891505f4c87d"
+  },
+  "node_b_layout": "./work/LEVIR-CD-full-test/layout128",
+  "evaluator": "scripts/evaluate_checkpoint_metrics.py",
+  "protocol": "--split test --device cuda --batch-size 8",
+  "checkpoint_root": "work/runs/node_b_baseline_matrix/<mode> plus work/runs/levir_fc_siam_conc_shared",
+  "models": [
+    "fc_ef",
+    "fc_siam_diff",
+    "fc_siam_conc",
+    "dsifn",
+    "stanet",
+    "snunet32",
+    "changeformer",
+    "bit",
+    "lightcdnet",
+    "ReGLoB-CD"
+  ],
+  "result_files": [
+    {
+      "file": "bit.json",
+      "bytes": 1189,
+      "sha256": "c0e429bc4b9d0681771011d8335a4d56158d94d4e9f84df3de0ff177d0782d23"
+    },
+    {
+      "file": "bit.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "bit.stdout",
+      "bytes": 1189,
+      "sha256": "c0e429bc4b9d0681771011d8335a4d56158d94d4e9f84df3de0ff177d0782d23"
+    },
+    {
+      "file": "changeformer.json",
+      "bytes": 1217,
+      "sha256": "a4203db90912fee2fafc0793e4fa530bfa021b7dc89fb8653e9ecc8b7eaf482d"
+    },
+    {
+      "file": "changeformer.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "changeformer.stdout",
+      "bytes": 1217,
+      "sha256": "a4203db90912fee2fafc0793e4fa530bfa021b7dc89fb8653e9ecc8b7eaf482d"
+    },
+    {
+      "file": "dsifn.json",
+      "bytes": 1196,
+      "sha256": "ed744511107c1ece0a912c503437b59117e66abf2f5f78236ea094e5ad9f449f"
+    },
+    {
+      "file": "dsifn.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "dsifn.stdout",
+      "bytes": 1196,
+      "sha256": "ed744511107c1ece0a912c503437b59117e66abf2f5f78236ea094e5ad9f449f"
+    },
+    {
+      "file": "fc_ef.json",
+      "bytes": 1196,
+      "sha256": "e780f7648f6283d4211da936c6bd7462ba69ff51b93f761fa47afd2fe1c9ed04"
+    },
+    {
+      "file": "fc_ef.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "fc_ef.stdout",
+      "bytes": 1196,
+      "sha256": "e780f7648f6283d4211da936c6bd7462ba69ff51b93f761fa47afd2fe1c9ed04"
+    },
+    {
+      "file": "fc_siam_conc.json",
+      "bytes": 1202,
+      "sha256": "f041ac2dac6464a04e13943653dc792df9deb3a35117d71074683454025adc4b"
+    },
+    {
+      "file": "fc_siam_conc.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "fc_siam_conc.stdout",
+      "bytes": 1202,
+      "sha256": "f041ac2dac6464a04e13943653dc792df9deb3a35117d71074683454025adc4b"
+    },
+    {
+      "file": "fc_siam_diff.json",
+      "bytes": 1211,
+      "sha256": "08818c7bc18e611bb271529975eac2a91ba59f260fbe6ef581f6c0afccd8e418"
+    },
+    {
+      "file": "fc_siam_diff.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "fc_siam_diff.stdout",
+      "bytes": 1211,
+      "sha256": "08818c7bc18e611bb271529975eac2a91ba59f260fbe6ef581f6c0afccd8e418"
+    },
+    {
+      "file": "lightcdnet.json",
+      "bytes": 1208,
+      "sha256": "b4c2b1034a81b712c0c46060880df61e7fc37b2fd631a0e70a3a4b12da377d30"
+    },
+    {
+      "file": "lightcdnet.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "lightcdnet.stdout",
+      "bytes": 1208,
+      "sha256": "b4c2b1034a81b712c0c46060880df61e7fc37b2fd631a0e70a3a4b12da377d30"
+    },
+    {
+      "file": "reglob_cd.json",
+      "bytes": 1236,
+      "sha256": "b98209c60ea3b5585b4d0c0c379cebc41e6fd55ab84ad28288e7b2fc00a51de6"
+    },
+    {
+      "file": "reglob_cd.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "reglob_cd.stdout",
+      "bytes": 1237,
+      "sha256": "ca1edead92f417192a2b0994a63984a924737bbc180e486d607307c58a96d23e"
+    },
+    {
+      "file": "runner.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "runner.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "snunet32.json",
+      "bytes": 1207,
+      "sha256": "af5891c277bb21891ac41d71054a940fd93bfc94ed58a4a7d80654e3967e2463"
+    },
+    {
+      "file": "snunet32.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "snunet32.stdout",
+      "bytes": 1207,
+      "sha256": "af5891c277bb21891ac41d71054a940fd93bfc94ed58a4a7d80654e3967e2463"
+    },
+    {
+      "file": "stanet.json",
+      "bytes": 1199,
+      "sha256": "f4323748e9b310742fc78d046055dffab7d72c45b8fddc041d854572a854a0c2"
+    },
+    {
+      "file": "stanet.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "stanet.stdout",
+      "bytes": 1199,
+      "sha256": "f4323748e9b310742fc78d046055dffab7d72c45b8fddc041d854572a854a0c2"
+    }
+  ],
+  "partial_full_resolution_transfer": "./work/LEVIR-CD-full-test/test_bundle.zip",
+  "status": "completed for all listed modes, inference-only on checkpoints trained on bounded 64/16 smoke subset",
+  "result_file_count": 32
+}

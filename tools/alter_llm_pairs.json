@@ -1,0 +1,32 @@
+{
+  "note": "Matched ALTER LLM-vs-no-LLM pairs (identical data, crop/augmentation seed, decoder, and WMCA local-window correspondence architecture; differing only in LLM reasoner vs no-LLM).",
+  "pairs": [
+    {"benchmark": "SYSU-CD", "regime": "pseudo_change_relational", "setting": "ALTER-8B, 10k (scale ladder)", "a": "node_b/alter_abl_sysu_8b_s17", "b": "node_b/alter_abl_sysu_nor_s17"},
+    {"benchmark": "SYSU-CD", "regime": "pseudo_change_relational", "setting": "ALTER-4B, 10k (scale ladder)", "a": "node_a/alter_abl_sysu_4b_s17", "b": "node_b/alter_abl_sysu_nor_s17"},
+    {"benchmark": "SYSU-CD", "regime": "pseudo_change_relational", "setting": "ALTER-2B, 10k (scale ladder)", "a": "node_b/alter_abl_sysu_ref_s17", "b": "node_b/alter_abl_sysu_nor_s17"},
+    {"benchmark": "SYSU-CD", "regime": "pseudo_change_relational", "setting": "ALTER-8B, 30k (main)", "a": "node_a/alter_sysu_8b_s17", "b": "node_b/alter_nor_sysu_2b_s17"},
+    {"benchmark": "SYSU-CD", "regime": "pseudo_change_relational", "setting": "ALTER-2B, 30k (two-timescale)", "a": "node_b/alter_sysu_2b_twoscale_s17", "b": "node_b/alter_nor_sysu_2b_s17"},
+    {"benchmark": "SECOND", "regime": "pseudo_change_relational", "setting": "ALTER-8B, 30k SCD (binary mask)", "a": "node_b/alter_second_8b_s17", "b": "node_a/alter_nor_second_2b_s17"},
+    {"benchmark": "SECOND", "regime": "pseudo_change_relational", "setting": "ALTER-2B, 30k SCD (binary mask)", "a": "node_a/alter_second_2b_s17", "b": "node_a/alter_nor_second_2b_s17"},
+    {"benchmark": "S2Looking", "regime": "pseudo_change_relational", "setting": "ALTER-8B, 40k (main)", "a": "node_b/alter_s2looking_8b_s17", "b": "node_a/alter_nor_s2looking_2b_s17"},
+    {"benchmark": "S2Looking", "regime": "pseudo_change_relational", "setting": "ALTER-2B, 40k", "a": "node_b/alter_s2looking_2b_s17", "b": "node_a/alter_nor_s2looking_2b_s17"},
+    {"benchmark": "LEVIR-CD", "regime": "single_class_saturated", "setting": "ALTER-8B, 20k (main)", "a": "node_a/alter_levir_8b_s17", "b": "node_b/alter_nor_levir_2b_s17"},
+    {"benchmark": "LEVIR-CD", "regime": "single_class_saturated", "setting": "ALTER-2B, 20k", "a": "node_b/alter_levir_2b_s17", "b": "node_b/alter_nor_levir_2b_s17"},
+    {"benchmark": "WHU-CD", "regime": "single_class_saturated", "setting": "ALTER-8B, 20k (main)", "a": "node_a/alter_whu_8b_s17", "b": "node_b/alter_nor_whu_2b_s17"},
+    {"benchmark": "WHU-CD", "regime": "single_class_saturated", "setting": "ALTER-2B, 20k", "a": "node_b/alter_whu_2b_s17", "b": "node_b/alter_nor_whu_2b_s17"},
+    {"benchmark": "CDD", "regime": "single_class_saturated", "setting": "ALTER-8B, 30k (main)", "a": "node_b/alter_cdd_8b_s17", "b": "node_a/alter_nor_cdd_2b_s17"},
+    {"benchmark": "CDD", "regime": "single_class_saturated", "setting": "ALTER-2B, 30k", "a": "node_b/alter_cdd_2b_s17", "b": "node_a/alter_nor_cdd_2b_s17"},
+    {"benchmark": "LEVIR-CD", "regime": "stress_transfer", "setting": "ALTER-2B, 20k, shift-aug 16 px", "a": "node_a/alter_mis_levir_s17", "b": "node_a/alter_mis_levir_nor_s17"},
+    {"benchmark": "LEVIR-CD", "regime": "stress_transfer", "setting": "ALTER-2B, 10k, 5% labels", "a": "node_a/alter_lfrac_levir_05_s17", "b": "node_a/alter_lfrac_levir_05_nor_s17"},
+    {"benchmark": "LEVIR-CD", "regime": "stress_transfer", "setting": "ALTER-2B, 10k, 10% labels", "a": "node_a/alter_lfrac_levir_10_s17", "b": "node_a/alter_lfrac_levir_10_nor_s17"},
+    {"benchmark": "LEVIR-CD", "regime": "stress_transfer", "setting": "ALTER-2B, 10k, 25% labels", "a": "node_b/alter_lfrac_levir_25_s17", "b": "node_a/alter_lfrac_levir_25_nor_s17"},
+    {"benchmark": "LEVIR-CD", "regime": "stress_transfer", "setting": "ALTER-2B, 10k, 50% labels", "a": "node_b/alter_lfrac_levir_50_s17", "b": "node_a/alter_lfrac_levir_50_nor_s17"},
+    {"benchmark": "LEVIR-CD", "regime": "stress_transfer", "setting": "ALTER-2B, 10k, 100% labels", "a": "node_b/alter_lfrac_levir_100_s17", "b": "node_b/alter_lfrac_levir_100_nor_s17"},
+    {"benchmark": "LEVIR-CD", "regime": "multi_definition_joint", "setting": "Unified 4-benchmark joint ALTER-2B, 40k (in-domain)", "a": "node_a/alter_joint_2b_s17/test_per_tile_LEVIR-CD.npz", "b": "node_a/alter_joint_nor_2b_s17/test_per_tile_LEVIR-CD.npz"},
+    {"benchmark": "WHU-CD", "regime": "multi_definition_joint", "setting": "Unified 4-benchmark joint ALTER-2B, 40k (in-domain)", "a": "node_a/alter_joint_2b_s17/test_per_tile_WHU-CD.npz", "b": "node_a/alter_joint_nor_2b_s17/test_per_tile_WHU-CD.npz"},
+    {"benchmark": "SYSU-CD", "regime": "multi_definition_joint", "setting": "Unified 4-benchmark joint ALTER-2B, 40k (in-domain)", "a": "node_a/alter_joint_2b_s17/test_per_tile_SYSU-CD.npz", "b": "node_a/alter_joint_nor_2b_s17/test_per_tile_SYSU-CD.npz"},
+    {"benchmark": "S2Looking", "regime": "multi_definition_joint", "setting": "Unified 4-benchmark joint ALTER-2B, 40k (in-domain)", "a": "node_a/alter_joint_2b_s17/test_per_tile_S2Looking.npz", "b": "node_a/alter_joint_nor_2b_s17/test_per_tile_S2Looking.npz"},
+    {"benchmark": "CDD", "regime": "zero_shot_definition_transfer", "setting": "Unified 4-benchmark joint ALTER-2B, 40k (zero-shot CDD)", "a": "node_a/alter_joint_2b_s17/test_per_tile_CDD.npz", "b": "node_a/alter_joint_nor_2b_s17/test_per_tile_CDD.npz"},
+    {"benchmark": "CLCD", "regime": "zero_shot_definition_transfer", "setting": "Unified 4-benchmark joint ALTER-2B, 40k (zero-shot CLCD cropland)", "a": "node_a/alter_joint_2b_s17/test_per_tile_CLCD.npz", "b": "node_a/alter_joint_nor_2b_s17/test_per_tile_CLCD.npz"}
+  ]
+}

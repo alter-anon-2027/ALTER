@@ -1,0 +1,24 @@
+{
+  "dataset": "WUSU",
+  "track": "publisher BCD auxiliary collision probe",
+  "status": "invalidated and retained",
+  "failure": "Publisher train and test BCD branches reuse identical tile stems. The unprefixed flat A/B/label materializer overwrote train/val files when writing test files.",
+  "train_list_count": 1004,
+  "val_list_count": 112,
+  "test_list_count": 1116,
+  "materialized_counts_per_modality": {
+    "A": 1116,
+    "B": 1116,
+    "label": 1116
+  },
+  "collision_count": 1116,
+  "e_drive_layout": "data/raw/WUSU-bcd-full-collision-probe/",
+  "node_b_layout": "./work/WUSU-bcd-full-collision-probe/",
+  "runs": [
+    "work/runs/wusu_bcd_full20_matrix",
+    "work/runs/wusu_bcd_full20_reglob",
+    "work/runs/wusu_bcd_full20_test_metrics",
+    "work/runs/wusu_bcd_full20_test_metrics_reglob"
+  ],
+  "created_utc": "2026-11-20T05:36:57.990806+00:00"
+}
